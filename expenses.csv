@@ -1,0 +1,49 @@
+date,category,amount,note
+2026-10-01,Food,180,Breakfast
+2026-10-03,Transport,90,Bus fare
+2026-10-05,Shopping,1250,Clothes
+2026-10-07,Bills,850,Phone recharge
+2026-10-09,Food,240,Lunch
+2026-10-11,Education,600,Study materials
+2026-10-13,Transport,160,Auto fare
+2026-10-15,Food,320,Dinner
+2026-10-17,Entertainment,450,Movie
+2026-10-19,Shopping,780,Shoes
+2026-10-21,Food,210,Snacks
+2026-10-23,Bills,1200,Electricity bill
+2026-10-25,Transport,110,Bus fare
+2026-10-27,Education,950,Online course
+2026-10-29,Food,290,Groceries
+2026-11-01,Food,200,Breakfast
+2026-11-03,Transport,120,Bus fare
+2026-11-05,Shopping,1600,Clothes
+2026-11-07,Bills,900,Internet bill
+2026-11-09,Food,350,Lunch
+2026-11-11,Education,700,Books
+2026-11-13,Transport,180,Auto fare
+2026-11-15,Food,280,Dinner
+2026-11-17,Entertainment,600,Concert ticket
+2026-11-19,Shopping,950,Bag
+2026-11-21,Food,230,Snacks
+2026-11-23,Bills,1150,Electricity bill
+2026-11-25,Transport,140,Bus fare
+2026-11-27,Education,500,Notebook
+2026-11-29,Food,310,Groceries
+2026-12-01,Food,220,Breakfast
+2026-12-03,Transport,100,Bus fare
+2026-12-05,Shopping,2100,Winter clothes
+2026-12-07,Bills,950,Internet bill
+2026-12-09,Food,390,Lunch
+2026-12-11,Education,850,Course fee
+2026-12-13,Transport,170,Auto fare
+2026-12-15,Food,300,Dinner
+2026-12-17,Entertainment,500,Event
+2026-12-19,Shopping,1100,Backpack
+2026-12-21,Food,260,Snacks
+2026-12-23,Bills,1300,Electricity bill
+2026-12-25,Transport,150,Bus fare
+2026-12-27,Education,650,Study materials
+2026-12-29,Food,340,Groceries
+2026-10-30,Food,,Missing amount
+2026-11-30,Shopping,-250,Negative amount
+2026-12-30,Transport,,Missing amount
